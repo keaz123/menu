@@ -1,0 +1,61 @@
+Creating and Using SKUs at Partner Group and Revenue Center Levels
+Step 1: Create a SKU
+
+Navigate to Menu → SKU Category.
+
+Click on “+ SKU Item”.
+
+Fill in all the required fields.
+
+Click Save.
+
+The SKU will be created successfully, and the system will redirect you back to the SKU tab.
+
+The newly created SKU will appear in the SKU list.
+
+Note:
+Creating a SKU from the Partner Group level makes it accessible to all Revenue Centers under the same partner. Each Revenue Center can use this SKU in their respective menus.
+
+Step 2: Assign SKU from Partner Group Level
+
+A Partner Group user can directly assign a SKU to any Revenue Center by adding it to a menu.
+
+Example:
+
+Go to the Menu Catalog from the Partner Group level.
+
+Find a menu that is assigned to the Panther Bar Revenue Center.
+
+Add the newly created SKU to that menu.
+
+To verify, log in to the Panther Bar Revenue Center.
+
+Go to Menu Catalog → [Menu Name] where the SKU was added.
+
+Observe that the SKU appears in the menu, confirming successful assignment.
+
+Step 3: Create or Use SKU from Revenue Center Level
+
+Revenue Center users also have the ability to manage SKUs in two ways:
+
+Option 1: Create a new SKU
+
+Log in to any Revenue Center.
+
+Go to Menu → SKU Category and create a new SKU.
+
+Once created, this SKU automatically becomes available at the Partner Group level and can be assigned to other Revenue Centers.
+
+Option 2: Use an existing SKU
+
+Revenue Center users can also use existing SKUs created at the Partner Group level.
+
+Simply add the desired SKU to a menu within that Revenue Center.
+
+Summary
+
+SKUs created at the Partner Group level are accessible across all Revenue Centers.
+
+SKUs created at the Revenue Center level also become visible at the Partner Group level and can be shared with other Revenue Centers.
+
+Both Partner Group and Revenue Center users can add SKUs to their menus, ensuring flexible and centralized SKU management.
